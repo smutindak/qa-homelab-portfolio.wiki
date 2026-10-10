@@ -56,12 +56,12 @@ Senior QA Automation Engineer with 10+ years of experience in test automation, f
 
 ## Certifications
 
-- Postman API Testing from Scratch — Udemy, March 2023
-- Appium Mobile Testing Framework — Udemy, May 2023
-- Master Class Software Testing with Jira & Agile — Udemy, March 2023
-- REST API Automation (REST Assured Java) — Udemy, August 2023
-- GIT with Bitbucket: Practical Workflow — Udemy, February 2023
-- Playwright: Web Automation Testing From Zero to Hero — Udemy, June 2024
+- [Postman API Testing from Scratch](https://www.udemy.com/certificate/UC-2a7e82a8-7ec7-400b-83cd-b4fbe74389ab/) — Udemy, March 2023
+- [Appium Mobile Testing Framework](https://www.udemy.com/certificate/UC-15f14749-b728-491a-8936-6c919b99f448/) — Udemy, May 2023
+- [Master Class Software Testing with Jira & Agile](https://www.udemy.com/certificate/UC-ac61047b-c545-4582-bd2e-dfd0f3128aaa/) — Udemy, March 2023
+- [REST API Automation (REST Assured Java)](https://www.udemy.com/certificate/UC-820e89e1-e1d2-40dc-ab23-ab325f86522a/) — Udemy, August 2023
+- [GIT with Bitbucket: Practical Workflow](https://www.udemy.com/certificate/UC-9aba6a91-f24b-4be4-a49f-e3c0262709d8/) — Udemy, February 2023
+- [Playwright: Web Automation Testing From Zero to Hero](https://www.udemy.com/certificate/UC-384595e5-2ab9-4579-8649-a29e23e2f617) — Udemy, June 2024
 
 ## Education
 
